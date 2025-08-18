@@ -1,0 +1,49 @@
+body {
+  
+  font-family: Arial, sans-serif;
+}
+
+.todo-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: transparent  ;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+
+.todo-item:hover {
+  background: #f1f1f1;
+}
+
+.todo-text {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+.btn {
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  text-align: center;
+  
+}
+h3{
+  color: #dee2e6;
+}
